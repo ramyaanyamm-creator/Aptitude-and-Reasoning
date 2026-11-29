@@ -1,0 +1,17 @@
+Probability card drawn from 52 is a diamond or a king?
+2/13
+4/13
+1/13
+0.0192
+Solution:
+Use the addition rule: P(A or B) = P(A) + P(B) − P(A and B)
+
+Diamonds = 13, so P(diamond) = 13/52
+Kings = 4, so P(king) = 4/52
+King of diamonds is counted in both = 1, so P(both) = 1/52
+
+P(diamond or king) = 13/52 + 4/52 − 1/52 = 16/52 = 4/13
+
+Check by counting: 13 diamonds plus 3 other kings (the king of diamonds is already counted) = 16 cards, and 16/52 = 4/13 ✓
+
+The correct option is 4/13.
