@@ -1,0 +1,20 @@
+Two cards are drawn from a pack of 52 cards. The probability that out of 2 cards, one card is red and one card is black is
+26/51
+10/19
+25/51
+1/2
+Solution:
+The pack has 26 red and 26 black cards, and the two cards are drawn without replacement.
+
+Total ways to choose 2 cards = C(52, 2) = 1326
+Ways to choose 1 red and 1 black = 26 × 26 = 676
+
+P(one red, one black) = 676/1326 = 26/51
+
+Check using sequential draws:
+
+Red first, then black: (26/52) × (26/51) = 13/51
+Black first, then red: (26/52) × (26/51) = 13/51
+Total = 13/51 + 13/51 = 26/51 ✓
+
+The correct option is 26/51.
