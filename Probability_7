@@ -1,0 +1,17 @@
+An urn contains 9 red, 7 white and 4 black balls. If two balls are drawn at random, find the probability that both balls are red.
+18/95
+91/190
+87/190
+17/95
+Solution:
+Total balls = 9 + 7 + 4 = 20, and the two balls are drawn without replacement.
+
+Ways to choose 2 red balls = C(9, 2) = 36
+Total ways to choose 2 balls = C(20, 2) = 190
+
+P(both red) = 36/190 = 18/95
+
+Check using sequential draws:
+(9/20) × (8/19) = 72/380 = 18/95 ✓
+
+The correct option is 18/95.
