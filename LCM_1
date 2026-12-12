@@ -1,0 +1,21 @@
+How many numbers between 200 and 400 are divisible by 3, 4 and 5 together?
+3
+5
+4
+6
+Solution:
+A number divisible by 3, 4 and 5 together must be divisible by their LCM.
+
+LCM(3, 4, 5) = 60
+
+Multiples of 60 between 200 and 400:
+
+60 × 4 = 240
+60 × 5 = 300
+60 × 6 = 360
+
+(60 × 3 = 180 is below 200 and 60 × 7 = 420 is above 400.)
+
+So there are 3 such numbers: 240, 300 and 360.
+
+The correct option is 3.
